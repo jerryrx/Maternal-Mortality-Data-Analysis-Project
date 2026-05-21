@@ -1,2 +1,2 @@
 # Maternal-Mortality-Data-Analysis-Project
-This analysis shows the martenal mortality rate of mothers accross Africa compard to the world.
+Extracted and cleaned global maternal mortality data from Our World in Data to analyze historical trends. Handled data preprocessing to remove inconsistencies and built line and bar plots to compare regional metrics. Discovered that while Africa recorded the highest mortality ratio in 2020, long-term trends show steady, data-backed improvements over time, highlighting the positive impact of healthcare investments.
